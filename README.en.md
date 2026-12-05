@@ -30,7 +30,7 @@ Dingding Radio (TingTing Radio) is a minimalist, e-ink-style internet radio play
 SHA-256 (v2026.12.5):
 
 ```
-armeabi-v7a / arm64-v8a / Android 5~17 (main build): 111E9655D31D1A1A9F7E2A6E5FAA22AB67604B7BFA05B903FD9D8E7E0FA5550A
+armeabi-v7a / arm64-v8a / Android 5~17 (main build): CDF015C4ADEE3D0004682201F87B2C867CE2174EE0FC15E8B51F9A1B4DAED081
 armeabi-v7a / Android 4~9 (legacy build): F32F97A1CB5666C90CBB831AD7225A0CCF92D5DF12A49A0472A6E033EF41B974
 ```
 
