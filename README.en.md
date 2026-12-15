@@ -18,35 +18,29 @@ Dingding Radio (TingTing Radio) is a minimalist, e-ink-style internet radio play
 
 | Item | Details |
 |---|---|
-| Latest version | [v2026.12.5](https://github.com/haijiang2023/tingting-radio/releases/latest) |
-| Package (recommended) | `01-ting-radio-android5-17_armeabi-v7a-v8a-2026.12.5.apk` (~38.6 MB) |
-| Package (legacy devices) | `02-ting-radio-android4-9_armeabi-v7a-2026.12.5.apk` (~2.6 MB) |
-| Requirements | **5.0 (API 21) – 17**: armeabi-v7a / arm64-v8a; **4.x (API 17+) – 9**: armeabi-v7a |
+| Latest version | [v2026.12.15](https://github.com/haijiang2023/tingting-radio/releases/latest) |
+| Package (recommended) | `01-ting-radio-android7-17_armeabi-v7a-v8a-2026.12.15.apk` (~39.7 MB) |
+| Package (legacy devices) | `02-ting-radio-android4-9_armeabi-v7a-2026.12.5.apk` (~2.6 MB, still available in the v2026.12.5 release) |
+| Requirements | **7.0 (API 24) and above**: armeabi-v7a / arm64-v8a; **4.x (API 17+) – 9**: armeabi-v7a |
 | Languages | Follow system + 14 languages: Simplified/Traditional Chinese, English, Español, Deutsch, Français, Русский, Português, Italiano, Ελληνικά, Nederlands, Română, Polski |
 | Price | Free, no ads, no sign-in required |
 
 **[⬇ Download the latest APK (GitHub Releases)](https://github.com/haijiang2023/tingting-radio/releases/latest)**
 
-SHA-256 (v2026.12.5):
+SHA-256 (v2026.12.15):
 
 ```
-armeabi-v7a / arm64-v8a / Android 5~17 (main build): CDF015C4ADEE3D0004682201F87B2C867CE2174EE0FC15E8B51F9A1B4DAED081
-armeabi-v7a / Android 4~9 (legacy build): F32F97A1CB5666C90CBB831AD7225A0CCF92D5DF12A49A0472A6E033EF41B974
+armeabi-v7a / arm64-v8a / Android 7.0+ (main build): F03CB9CCB9D0534B7193591AF8EC2858C3DDAD4E6C21DB1C5BEE154A22108274
 ```
 
-Verify the checksum after downloading, then install. Most devices should use the **main build**; Android 4.x devices should use the legacy build.
+Verify the checksum after downloading, then install. Most devices should use the **main build**; Android 4.x devices should get the legacy build from the [v2026.12.5 release](https://github.com/haijiang2023/tingting-radio/releases/tag/v2026.12.5).
 
-## What's new (v2026.12.5)
+## What's new (v2026.12.15)
 
-1. Improved interface layouts, especially landscape on tablets and large-screen devices;
-2. Performance improvements for older, low-end devices — smooth even with 1 GB of RAM;
-3. Automatic frequency assignment, so stations can outnumber FM slots;
-4. Bluetooth controls for switching stations;
-5. New vinyl player screen;
-6. Import M3U8 stations from a network URL or a local file;
-7. Previous / next buttons on the lock screen and notification;
-8. The sleep timer can reuse the last set duration;
-9. Various other improvements and bug fixes.
+1. New automatic loudness leveling — volume no longer jumps when switching stations;
+2. New automatic multi-device sync: pair devices on the same Wi-Fi and stations, groups and favorites merge automatically;
+3. New real spectrum animation — the player's spectrum follows the actual audio;
+4. Various other improvements and bug fixes.
 
 ## Features
 
@@ -55,6 +49,9 @@ Verify the checksum after downloading, then install. Most devices should use the
 - **Multiple player screens** — Simple, Compact, Vinyl and Radio skins, including a draggable FM dial.
 - **Automatic frequency assignment** — reuse FM slots when stations outnumber them, without dropping stations.
 - **Bluetooth controls** — switch stations from a connected Bluetooth device.
+- **Multi-device sync** — pair phones / tablets on the same Wi-Fi; stations, groups and favorites merge automatically.
+- **Automatic loudness leveling** — evens out volume between stations, so switching no longer jumps from quiet to loud.
+- **Real audio spectrum** — the player's spectrum is driven by the actual audio.
 - **Keeps playing with the screen off** — foreground media service + wake lock; playback continues when locked or backgrounded.
 - **Notification and lock-screen controls** — play, pause, previous, next, stop.
 - **Your own station library** — add MP3 / M3U8 stations manually or bulk-import them from the clipboard; edit, move, delete, group, bulk-group and bulk-delete.
@@ -104,8 +101,8 @@ Dingding Radio (TingTing Radio) is a free **internet radio** and **online radio*
 
 - No station directory or sample stations are built in. Add all stations yourself.
 - You provide the stream URLs; third-party streams may expire or be region-restricted.
-- Stations, groups, favorites and volume are stored on your device only. Uninstalling clears them.
-- Two builds are published: **armeabi-v7a / arm64-v8a (Android 5–17)** and **armeabi-v7a (Android 4–9)**.
+- Stations, groups, favorites and volume are stored on your device only. Multi-device sync runs directly over your local network and never touches a server. Uninstalling clears them.
+- Two builds are published: **armeabi-v7a / arm64-v8a (Android 7.0+)** and **armeabi-v7a (Android 4–9)**.
 - Source code is not provided. The app and this repository's content are copyrighted. The APK may be downloaded and installed for personal listening. Do not repackage, modify and redistribute it, or use it commercially.
 
 Official website: <https://www.caicaiapp.com/radio/>
